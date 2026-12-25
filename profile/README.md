@@ -17,7 +17,6 @@ This organization contains all of our open-source projects and documentation :)
 ## Get started
 
 - 💛 [Our website](https://www.purduehackers.com)
-- 🌲 [Evergreen](https://github.com/purduehackers/evergreen), our eternal living knowledgebase
 - 💻 [Our Discord community](https://discord.gg/phack), 3,000+ members, where we announce all our events (and also it's a really cool community)
 - 🔧 [The Makerspace](https://makerspace.purduehackers.com), BHEE 280N
 - 💸 [µgrants](https://grants.purduehackers.com), up to $1,000
