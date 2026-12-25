@@ -8,7 +8,7 @@ We're a student-run hacker community at Purdue University. Since 2013, we've bee
 
 Most people on campus know us for [Hack Night](https://events.purduehackers.com/). 120+ builders every Friday night at Hack Night in the HIVE (BHEE 270/280, Electrical Engineering Building), from 8pm to when the last person leaves 🌙
 
-We also run [The Makerspace](https://makerspace.purduehackers.com) in BHEE 280N, inside the HIVE in BHEE. Need parts money? [µgrants](https://grants.purduehackers.com) go up to $1,000 for hardware, PCB, and software projects. At the end of the semester we hold The Show: [BENTO](https://events.purduehackers.com/events/show/bento), [spill](https://spill.purduehackers.com), and [BURST](https://burst.purduehackers.com).
+We also run [The Makerspace](https://makerspace.purduehackers.com) in BHEE 280N, inside the HIVE in BHEE. Need parts money? [µgrants](https://grants.purduehackers.com) go up to $1,000 for hardware, PCB, and software projects. At the end of the semester we hold The Show: [BENTO 🍱](https://bento.purduehackers.com), [spill ≋](https://spill.purduehackers.com), and [BURST ✷](https://burst.purduehackers.com).
 
 Open to everyone at Purdue, from ECE, MechE, CS, and CompE students to designers and artists. No application or dues.
 
