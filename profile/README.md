@@ -10,7 +10,7 @@ Most people on campus know us for [Hack Night](https://events.purduehackers.com/
 
 We also run [The Makerspace](https://makerspace.purduehackers.com) in BHEE 280N, inside the HIVE in BHEE. Need parts money? [µgrants](https://grants.purduehackers.com) go up to $1,000 for hardware, PCB, and software projects. At the end of the semester we hold The Show: [BENTO](https://events.purduehackers.com/events/show/bento), [spill](https://spill.purduehackers.com), and [BURST](https://burst.purduehackers.com).
 
-Roughly 50% of members are ECE and MechE students. Open to all majors, no application or dues.
+Open to everyone at Purdue, from ECE, MechE, CS, and CompE students to designers and artists. No application or dues.
 
 This organization contains all of our open-source projects and documentation :)
 
